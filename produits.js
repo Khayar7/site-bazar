@@ -6,8 +6,8 @@
    ============================================================ */
 
 window.BOUTIQUE = {
-  nom: "Le Bazar",               // nom provisoire
-  logo: "",                      // ex. "images/logo.png" ; vide = le nom s'affiche en texte
+  nom: "Nomade",
+  logo: "images/logo.svg",
   whatsapp: "33639980000",       // numéro FICTIF : indicatif + numéro, sans + ni espaces
   telephone: "06 39 98 00 00",
   email: "bonjour@exemple.fr",

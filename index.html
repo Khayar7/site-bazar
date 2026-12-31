@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Le Bazar</title>
-<meta name="claude:search" content="Site vitrine d'un bazar en ligne avec parfums, maison, mode, high-tech, enfants et voyage. On parcourt une étagère de photos, on filtre et recherche les articles, on remplit un panier et on prépare sa commande WhatsApp. Style coloré bleu pétrole et safran. Boutique en ligne, catalogue, e-commerce sans paiement.">
+<title>Nomade</title>
+<meta name="claude:search" content="Site vitrine de Nomade, boutique en ligne qui vend de tout : parfums, maison, mode, high-tech, enfants et voyage. On parcourt une étagère de photos, on filtre et recherche les articles, on remplit un panier et on prépare sa commande WhatsApp. Style coloré bleu pétrole et safran. Boutique en ligne, catalogue, e-commerce sans paiement.">
+<meta name="description" content="Nomade : parfums, maison, mode, high-tech, jouets et voyage. Commandez simplement sur WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#06191d);--ink:light-dark(#08262b,#eaf6f6);--mut:light-dark(#4c6a6f,#9dc0c4);--line:light-dark(#d3e2e3,#1f444a);--bord:light-dark(#6f8f94,#5f8a90);--panel:light-dark(#e6f1f1,#0d2a30);--gren:#0e4a54;--deep:#082f36;--rose:#bfe3e3;--saf:#f6b02c;--act:light-dark(#0e4a54,#bfe3e3);--onact:light-dark(#fff,#08262b)}
@@ -26,14 +28,14 @@ a{color:inherit}svg{display:block}img{max-width:100%}
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--gren);color:#fff;padding:0 max(4vw,16px)}
 header .w{display:flex;align-items:center;gap:clamp(14px,3vw,34px);height:64px}
-.logo{font:800 32px/1 "Darker Grotesque",sans-serif;letter-spacing:-.03em;text-decoration:none;margin-right:auto;white-space:nowrap}.logo img{height:40px;display:block}
+.logo{font:800 32px/1 "Darker Grotesque",sans-serif;letter-spacing:-.03em;text-decoration:none;margin-right:auto;white-space:nowrap}.logo{display:flex;align-items:center;gap:10px}.logo img{height:44px;display:block}
 nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .ic{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:600}.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 #n{background:var(--saf);color:#08262b;min-width:26px;height:26px;border-radius:13px;display:grid;place-items:center;font-size:14px;font-weight:700;padding:0 6px}
 #n.b{animation:b .35s}@keyframes b{40%{transform:scale(1.45)}}
 #mn{display:none}@media(max-width:760px){#mn{display:flex}nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--deep);padding:8px max(4vw,16px) 14px;flex-direction:column;gap:0}nav.on{display:flex}nav a{font-size:18px;font-weight:600;padding:12px 0}}
 </style>
-<header><div class="w"><a class="logo" href="#haut" id="logo">Le Bazar</a>
+<header><div class="w"><a class="logo" href="#haut" id="logo"><img src="images/logo.svg" alt="" width="44" height="44">Nomade</a>
 <nav id="nav" aria-label="Principale"><a href="#catalogue">Articles</a><a href="#commander">Commander</a><a href="#infos">Infos pratiques</a></nav>
 <button class="ic" id="ouvre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1.5 13h-17zM8.500 10V7a3.500 3.500 0 0 1 7 0v3"/></svg>Panier <span id="n">0</span></button><button class="ic" id="mn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
 
@@ -56,7 +58,7 @@ h1{font-size:clamp(44px,6.2vw,84px);line-height:.86}
 @media(max-width:480px){.etag{gap:6px;padding:6px;aspect-ratio:1.02}}
 </style>
 <main><section class="hero" id="haut"><div class="w"><div>
-<h1>Un bazar où l’on trouve de tout</h1>
+<h1>Chez Nomade, on trouve de tout</h1>
 <p>Parfums, maison, mode, high-tech, jouets et voyage. Remplissez votre panier, puis commandez sur WhatsApp.</p>
 <form class="hs" id="hf" role="search"><label class="vh" for="hq">Rechercher un article</label><input id="hq" type="search" placeholder="Parfum, lampe, valise…" autocomplete="off"><button>Chercher</button></form>
 </div><div class="etag" id="etag" role="group" aria-label="Articles en vitrine"></div></div></section>
@@ -105,7 +107,7 @@ h1{font-size:clamp(44px,6.2vw,84px);line-height:.86}
 .inf .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:36px clamp(30px,6vw,90px)}
 dl{margin:26px 0 0;display:grid;gap:16px}dt{color:var(--mut);font-size:15px}dd{margin:0;font-size:19px;font-weight:600;overflow-wrap:anywhere}
 details{border-top:1.5px solid var(--line)}details:last-child{border-bottom:1.5px solid var(--line)}summary{cursor:pointer;font-weight:600;font-size:18px;padding:17px 34px 17px 0;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:26px;font-weight:400}details[open] summary::after{content:"–"}details p{padding:0 0 20px;max-width:62ch}
-footer{background:var(--gren);color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:26px 60px;align-items:end;justify-content:space-between}footer strong{display:block;font:800 clamp(64px,13vw,170px)/.72 "Darker Grotesque",sans-serif;letter-spacing:-.05em;padding-bottom:.08em}footer ul{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}footer li button{min-height:44px}footer li button:hover{text-decoration:underline}
+footer{background:var(--gren);color:#fff}footer .w{display:flex;flex-wrap:wrap;gap:26px 60px;align-items:end;justify-content:space-between}footer strong{display:block;font:800 clamp(64px,13vw,170px)/.72 "Darker Grotesque",sans-serif;letter-spacing:-.05em;padding-bottom:.08em}.fl{display:flex;align-items:center;gap:clamp(12px,2vw,28px)}.fl img{width:clamp(64px,11vw,140px)}footer ul{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}footer li button{min-height:44px}footer li button:hover{text-decoration:underline}
 @media(max-width:700px){.inf .w{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band inf" id="infos"><div class="w"><div><h2>Infos pratiques</h2><dl><div><dt>Boutique</dt><dd id="ia"></dd></div><div><dt>Ouverture</dt><dd id="ih"></dd></div><div><dt>Téléphone et WhatsApp</dt><dd id="it"></dd></div><div><dt>E-mail</dt><dd id="ie"></dd></div></dl></div>
@@ -113,7 +115,7 @@ footer{background:var(--gren);color:#fff}footer .w{display:flex;flex-wrap:wrap;g
 <details><summary>Comment se passe le paiement ?</summary><p>Rien n’est payé sur le site. Nous vous indiquons les moyens de paiement au moment de confirmer la commande sur WhatsApp.</p></details>
 <details><summary>Un article est épuisé, que faire ?</summary><p>Ouvrez sa fiche et demandez-nous la date de retour : le message est déjà prêt.</p></details>
 <details><summary>Puis-je demander un article absent du site ?</summary><p>Oui. Décrivez-le nous sur WhatsApp, avec une photo si possible, et nous vous dirons si nous pouvons le trouver.</p></details></div></div></section></main>
-<footer class="band"><div class="w"><strong data-nom>Le Bazar</strong><ul id="fr"></ul></div></footer>
+<footer class="band"><div class="w"><div class="fl"><img src="images/logo.svg" alt="" loading="lazy"><strong data-nom>Nomade</strong></div><ul id="fr"></ul></div></footer>
 
 <style>
 dialog{border:0;padding:0;background:var(--bg);color:var(--ink);max-width:none;max-height:none}dialog::backdrop{background:#08262bb0}
@@ -160,7 +162,7 @@ let ray='',favs=lire('favoris',[]);
 let pan=lire('panier',[]).filter(l=>par(l.id)?.stock>0&&(!par(l.id).choix||par(l.id).choix.some(c=>c.nom===l.c))).map(l=>({...l,q:Math.min(l.q,par(l.id).stock)}));
 
 document.title=B.nom;document.querySelectorAll('[data-nom]').forEach(e=>e.textContent=B.nom);
-$('logo').innerHTML=B.logo?`<img src="${esc(B.logo)}" alt="${esc(B.nom)}">`:esc(B.nom);
+$('logo').innerHTML=(B.logo?`<img src="${esc(B.logo)}" alt="">`:'')+esc(B.nom);
 $('ia').textContent=B.adresse;$('ih').textContent=B.horaires;$('it').textContent=B.telephone;$('ie').textContent=B.email;$('ex').hidden=!B.exemple;
 $('il').textContent=`La livraison coûte ${eur(B.fraisLivraison)}.`+(B.livraisonOfferteDes?` Elle est offerte à partir de ${eur(B.livraisonOfferteDes)} d’achat.`:'')+' Le retrait en boutique est gratuit.';
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=waLien('Bonjour, j’ai une question.');a.target='_blank';a.rel='noopener'});
@@ -179,7 +181,7 @@ const dess=()=>{
  const m=norm($('q').value).split(/\s+/).filter(Boolean),t=$('tri').value;
  const L=P.filter(p=>(!ray||p.rayon===ray)&&(!$('st').checked||p.stock>0)&&(!$('fv').checked||favs.includes(p.id))&&m.every(w=>norm(p.nom+' '+p.description+' '+(R.find(r=>r.id===p.rayon)?.nom||'')).includes(w.length>3?w.replace(/s$/,''):w)));
  if(t==='a')L.sort((a,b)=>a.prix-b.prix);if(t==='d')L.sort((a,b)=>b.prix-a.prix);if(t==='n')L.sort((a,b)=>!!b.nouveau-!!a.nouveau);
- $('gr').innerHTML=L.map(carte).join('')||`<div class="vide"><h3 style="font:800 30px/1 'Darker Grotesque',sans-serif">${$('fv').checked&&!favs.length?'Aucun favori pour l’instant':'Aucun article ne correspond'}</h3><p>${$('fv').checked&&!favs.length?'Touchez le cœur d’un article pour le retrouver ici.':'Essayez un autre mot, ou affichez tout le bazar.'}</p><button class="btn" id="raz">Tout afficher</button></div>`;
+ $('gr').innerHTML=L.map(carte).join('')||`<div class="vide"><h3 style="font:800 30px/1 'Darker Grotesque',sans-serif">${$('fv').checked&&!favs.length?'Aucun favori pour l’instant':'Aucun article ne correspond'}</h3><p>${$('fv').checked&&!favs.length?'Touchez le cœur d’un article pour le retrouver ici.':'Essayez un autre mot, ou affichez tous les articles.'}</p><button class="btn" id="raz">Tout afficher</button></div>`;
  $('nb').textContent=L.length+(L.length>1?' articles':' article');$('tt').textContent=R.find(r=>r.id===ray)?.nom||'Tous les articles';
  document.querySelectorAll('#ray button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ray===ray));
  document.querySelectorAll('#etag button').forEach(b=>b.classList.toggle('off',!!ray&&b.dataset.r!==ray));compte();
